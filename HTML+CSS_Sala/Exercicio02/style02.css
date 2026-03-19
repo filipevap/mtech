@@ -1,0 +1,18 @@
+@font-face {
+    font-family: halis;
+    src: url(/Ahmet\ Altun\ \ HalisRBook.otf);
+}
+
+body{
+    background-color: palevioletred;
+    font-family: halis;
+    padding: 0px;
+    color: blue;
+}
+
+h1{
+    color: blue ;
+    font-size: x-large;
+    text-align: center;
+    padding: -20px;
+}
