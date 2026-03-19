@@ -1,0 +1,15 @@
+span{
+    font-weight: bold;
+    font-size: larger;
+    color: blue;
+}
+
+form{
+    border: 2px solid black;
+    width: fit-content;
+
+}
+button{
+    width: 90%;
+    margin:11px;
+}
